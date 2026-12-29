@@ -1,0 +1,140 @@
+
+
+.nav__list {
+  display: flex;
+  gap: 4px;
+}
+.nav__link {
+  color: rgba(255,255,255,0.9);
+  
+}
+.nav__link:hover { color: var(--white); background: rgba(255,255,255,0.1); }
+
+.footer {
+  background-color: #0a5c3a; 
+  color: #ffffff;
+  padding: 60px 80px;
+  border-radius: 16px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.footer__content {
+  max-width: 520px;
+  margin-left: auto;
+  text-align: right;
+}
+
+.footer__section {
+  margin-bottom: 40px;
+}
+
+.footer__section:last-child {
+  margin-bottom: 0;
+}
+
+.footer__title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+  color: #ffffff;
+}
+
+.footer__text {
+  font-size: 15px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+  max-width: 420px;
+  margin-left: auto;
+  line-height: 1.6;
+}
+
+.footer__contact {
+  margin-bottom: 20px;
+}
+
+.footer__contact:last-child {
+  margin-bottom: 0;
+}
+
+.footer__contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.footer__label {
+  font-size: 15px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.footer__icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  stroke: #ffffff;
+  fill: none;
+}
+
+.footer__value {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+  display: block;
+}
+
+.footer__link {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer__link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer__socials {
+  display: flex;
+  justify-content: flex-end;
+  gap: 18px;
+  margin-top: 8px;
+}
+
+.footer__social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  color: #ffffff;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.footer__social:hover {
+  opacity: 0.8;
+  transform: translateY(-2px);
+}
+
+.footer__social svg {
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 24px;
+  }
+
+  .footer__content {
+    max-width: 100%;
+  }
+
+  .footer__text {
+    max-width: 100%;
+  }
+}
